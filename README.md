@@ -101,7 +101,7 @@ chmod +x advanced_recon.sh
 ```
 # 3.Rode no seu alvo:
 ```text
-./advanced_recon.sh onrender.com
+./advanced_recon.sh exemplo.com
 ```
 
 # O que ele gera
@@ -117,3 +117,8 @@ nmap_scans/	            -      Scan de portas TCP comuns para cada IP ativo
 dns_txt.txt             -      Registros TXT do domínio
 dns_mx.txt              -      Registros MX do domínio
 crtsh_subdomains.txt	-      Subdomínios encontrados via certificados SSL
+```
+
+# Terminal
+
+![Principais Comandos Linux](./advanced_recon.png)
